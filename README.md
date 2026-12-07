@@ -1,6 +1,6 @@
-# Alexa per Wear OS sugli orologi Huawei (non ufficiale)
+# Alexa Wear: Alexa per Wear OS sugli orologi Huawei e Wear OS (non ufficiale)
 
-**Questa non è un'app ufficiale.** È l'app *Amazon Alexa per Wear OS* (`com.amazon.dee.alexaonwearos`, versione 2.0.1952) di **Amazon**, adattata per funzionare sugli orologi **Huawei Watch 3/4** (Android senza i servizi di Google), firmata con una chiave nostra. Alexa, Amazon e i relativi marchi e loghi sono di Amazon.com, Inc. o delle sue affiliate. Nessun legame con Amazon.
+**Questa non è un'app ufficiale.** È l'app *Amazon Alexa per Wear OS* (`com.amazon.dee.alexaonwearos`, versione 2.0.1952) di **Amazon**, adattata per funzionare sugli orologi **Huawei Watch 3/4** (Android senza i servizi di Google) e usata anche sugli orologi **Wear OS**, firmata con una chiave nostra. Su Wear OS, se c'è l'Alexa ufficiale, va prima disinstallata (firma diversa). Alexa, Amazon e i relativi marchi e loghi sono di Amazon.com, Inc. o delle sue affiliate. Nessun legame con Amazon.
 
 Si installa solo dallo **Store di prova di Gateway Assistant**, che si occupa anche dei permessi e del risparmio energetico di Huawei.
 
